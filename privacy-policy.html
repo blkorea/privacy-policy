@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>개인정보처리방침 - 영업의 신</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 24px 16px;
+      color: #202124;
+      line-height: 1.8;
+    }
+    h1 { font-size: 24px; color: #1A73E8; margin-bottom: 8px; }
+    h2 { font-size: 18px; margin-top: 32px; border-bottom: 1px solid #DADCE0; padding-bottom: 8px; }
+    p, li { font-size: 15px; color: #3C4043; }
+    ul { padding-left: 20px; }
+    .date { color: #9AA0A6; font-size: 13px; margin-bottom: 32px; }
+    table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+    th, td { border: 1px solid #DADCE0; padding: 10px 12px; font-size: 14px; text-align: left; }
+    th { background: #F8F9FA; font-weight: 600; }
+  </style>
+</head>
+<body>
+
+<h1>개인정보처리방침</h1>
+<p class="date">시행일: 2026년 04월 06일</p>
+
+<p>
+  <strong>영업의 신</strong>(이하 "앱")는 사용자의 개인정보를 중요하게 생각하며,
+  「개인정보 보호법」 및 관련 법령을 준수합니다.
+  본 방침은 앱이 수집하는 정보, 사용 목적, 보관 방법 및 사용자 권리에 대해 안내합니다.
+</p>
+
+<h2>1. 수집하는 정보</h2>
+<table>
+  <tr>
+    <th>수집 항목</th>
+    <th>수집 목적</th>
+    <th>저장 위치</th>
+  </tr>
+  <tr>
+    <td>연락처 (이름, 전화번호)</td>
+    <td>고객 프로필 생성 및 전화 수신 시 정보 표시</td>
+    <td>기기 내부</td>
+  </tr>
+  <tr>
+    <td>음성 녹음 파일</td>
+    <td>음성 메모를 텍스트로 변환 (AI 처리 후 삭제)</td>
+    <td>기기 내부 (임시)</td>
+  </tr>
+  <tr>
+    <td>카메라/사진</td>
+    <td>명함 이미지 스캔 및 정보 추출</td>
+    <td>기기 내부</td>
+  </tr>
+  <tr>
+    <td>전화 상태 정보</td>
+    <td>수신 전화 감지 및 고객 정보 팝업 표시</td>
+    <td>수집하지 않음 (실시간 처리만)</td>
+  </tr>
+  <tr>
+    <td>사용자가 입력한 키워드·메모</td>
+    <td>고객 정보 관리</td>
+    <td>기기 내부</td>
+  </tr>
+  <tr>
+    <td>OpenAI API 키</td>
+    <td>AI 기능(음성 인식, 키워드 추출) 사용</td>
+    <td>기기 내부 (암호화 저장)</td>
+  </tr>
+</table>
+
+<h2>2. 외부 서비스 전송 정보</h2>
+<p>아래 정보는 AI 처리를 위해 <strong>OpenAI</strong> 서버로 전송됩니다.</p>
+<ul>
+  <li>음성 녹음 파일 → 텍스트 변환(Whisper)</li>
+  <li>텍스트 내용 → 키워드 추출 및 대화 주제 생성(GPT-4o-mini)</li>
+  <li>명함 이미지 → 정보 추출(GPT-4o-mini Vision)</li>
+</ul>
+<p>
+  OpenAI로 전송된 데이터는 OpenAI의
+  <a href="https://openai.com/privacy" target="_blank">개인정보처리방침</a>에 따라 처리됩니다.
+  앱 개발사는 전송된 데이터를 별도로 저장하거나 열람하지 않습니다.
+</p>
+
+<h2>3. 앱 개발사의 데이터 수집</h2>
+<p>
+  현재 버전의 앱은 <strong>모든 데이터를 사용자 기기 내부에만 저장</strong>합니다.
+  앱 개발사 서버로 전송되거나 저장되는 개인정보는 없습니다.
+</p>
+
+<h2>4. 요청하는 권한 및 목적</h2>
+<table>
+  <tr>
+    <th>권한</th>
+    <th>사용 목적</th>
+  </tr>
+  <tr>
+    <td>연락처 읽기</td>
+    <td>기기에 저장된 연락처 목록을 불러와 고객 프로필 생성</td>
+  </tr>
+  <tr>
+    <td>마이크</td>
+    <td>고객 정보를 음성으로 메모 녹음</td>
+  </tr>
+  <tr>
+    <td>카메라</td>
+    <td>명함 촬영 및 정보 자동 입력</td>
+  </tr>
+  <tr>
+    <td>사진/미디어</td>
+    <td>프로필 사진 설정</td>
+  </tr>
+  <tr>
+    <td>전화 상태 읽기</td>
+    <td>수신 전화 감지 후 해당 고객 정보 팝업 표시</td>
+  </tr>
+  <tr>
+    <td>통화 기록 읽기</td>
+    <td>수신 전화 번호 확인을 통한 고객 매칭</td>
+  </tr>
+  <tr>
+    <td>알림</td>
+    <td>전화 수신 시 고객 정보 알림 표시</td>
+  </tr>
+</table>
+
+<h2>5. 데이터 보관 및 삭제</h2>
+<ul>
+  <li>모든 데이터는 사용자 기기에 저장되며, 앱 삭제 시 함께 삭제됩니다.</li>
+  <li>음성 녹음 파일은 AI 변환 처리 후 기기 내 임시 저장되며, 사용자가 직접 삭제할 수 있습니다.</li>
+  <li>앱 개발사는 사용자 데이터에 접근하거나 삭제를 요청받을 수 없습니다. (서버 미보유)</li>
+</ul>
+
+<h2>6. 아동 개인정보</h2>
+<p>
+  본 앱은 만 14세 미만 아동을 대상으로 하지 않으며,
+  아동의 개인정보를 의도적으로 수집하지 않습니다.
+</p>
+
+<h2>7. 개인정보처리방침 변경</h2>
+<p>
+  본 방침이 변경될 경우 앱 내 공지 또는 스토어 업데이트 메모를 통해 사전 안내합니다.
+  변경된 방침은 시행일부터 효력이 발생합니다.
+</p>
+
+<h2>8. 문의</h2>
+<p>
+  개인정보 관련 문의는 아래로 연락해 주세요.<br>
+  이메일: <strong>leekwanghyun2@gmail.com</strong>
+</p>
+
+</body>
+</html>
